@@ -19,7 +19,7 @@ When navigating a compatible configuration, boxplorer2 computes the distance est
 
 You can control _speed_ and _focus_ manually by selecting the view controller with the v key and then control the two values with arrows keys.
 
-For _--oculus_ output, there is not asymmetric view fustrum and _focus_ gets used to tweak your inter-pupillary distance instead.
+For _--oculus_ output, there is no asymmetric view fustrum and _focus_ gets used to tweak your inter-pupillary distance instead.
 
 # Try it! #
 
